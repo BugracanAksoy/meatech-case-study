@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: little container helper */
+:root { color-scheme: light dark; }
+.container { @apply max-w-3xl mx-auto px-4; }
